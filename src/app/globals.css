@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/*
+ * Light, warm-neutral palette. One brand colour (forest green) for actions and
+ * accepted decisions; red and amber only where the pipeline means "rejected"
+ * or "measured".
+ */
+@theme {
+  --color-canvas: #f7f7f4;
+  --color-surface: #ffffff;
+  --color-sunken: #f1f1ed;
+  --color-line: #e7e6e1;
+  --color-line-strong: #d7d6d0;
+
+  --color-fg: #141413;
+  --color-fg-2: #57564f;
+  --color-fg-3: #8d8c85;
+
+  --color-brand: #1f4d36;
+  --color-brand-hover: #163b29;
+  --color-brand-soft: #e7efe9;
+
+  --color-ok: #2b7a4b;
+  --color-ok-soft: #e5f1e9;
+  --color-bad: #b4432b;
+  --color-bad-soft: #fbebe6;
+  --color-warn: #96620f;
+  --color-warn-soft: #fbf1dd;
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --shadow-card: 0 1px 2px rgb(20 20 19 / 0.04), 0 1px 1px rgb(20 20 19 / 0.02);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+  }
+
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-fg-3);
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+  .pulse-dot {
+    animation: pulse-dot 1.4s ease-in-out infinite;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+  .rise {
+    animation: rise 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
