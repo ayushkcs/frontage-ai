@@ -8,6 +8,12 @@ It was built for the Innate AI storefront capture and visualisation brief.
 - **Live Prototype:** [frontageai.ayushk.blog](https://frontageai.ayushk.blog)
 - **[Design](./design.md):** Engineering decisions, quality checks, selected venues, and known limitations.
 
+<p align="center">
+  <a href="https://youtu.be/Zi9yZs-uBxc">
+    <img src="https://img.youtube.com/vi/Zi9yZs-uBxc/maxresdefault.jpg" width="800" alt="Frontage AI Demo" />
+  </a>
+</p>
+
 ## Overview
 
 ```mermaid
