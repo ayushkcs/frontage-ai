@@ -5,7 +5,7 @@ Frontage AI finds independent London venues with suitable frontages, captures ph
 
 It was built for the Innate AI storefront capture and visualisation brief.
 
-- **Live Prototype:** 
+- **Live Prototype:** [frontageai.ayushk.blog](https://frontageai.ayushk.blog)
 - **[Design](./design.md):** Engineering decisions, quality checks, selected venues, and known limitations.
 
 ## Overview
